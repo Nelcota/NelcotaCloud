@@ -1,7 +1,7 @@
 FROM rclone/rclone:1.76.0 AS rclone
 
 # Same major version as the database, so pg_dump and pg_restore match the server.
-FROM postgres:18.7
+FROM postgres:19.0
 RUN apt-get update \
     && apt-get install --yes --no-install-recommends ca-certificates \
     && rm -rf /var/lib/apt/lists/*
